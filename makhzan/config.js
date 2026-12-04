@@ -6,3 +6,7 @@ window.FIREBASE_CONFIG = {
   messagingSenderId: "970981461459",
   appId: "1:970981461459:web:a4b0a52d712b42d65f3326"
 };
+
+// اكتب هنا إيميل الأدمن بحروف صغيرة بدل العنوان ده.
+// الأدمن بس هو اللي يضيف ويعدّل ويحذف ويحط الصور.
+window.ADMIN_EMAIL = "ahw-admin@gmail.com";
